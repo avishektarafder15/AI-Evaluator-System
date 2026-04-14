@@ -1,0 +1,7 @@
+{
+  "name": "AI Assignment Evaluator Pro",
+  "description": "A sophisticated standalone AI system designed to evaluate student assignments rigorously using Gemini 3. It features document ingestion, rubric-based analysis, automated grading, and feedback generation, serving as an intelligent bridge for legacy student portals.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
